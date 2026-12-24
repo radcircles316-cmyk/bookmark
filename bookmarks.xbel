@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :912: for Floccus bookmark sync browser extension -->
+<!--- highestId :919: for Floccus bookmark sync browser extension -->
 
 <bookmark href="https://www.youtube.com/feed/subscriptions" id="1">
   <title></title>
@@ -2279,6 +2279,12 @@
   <bookmark href="https://www.google.com/search?q=jim%20legxacy" id="812">
     <title>jim legxacy - Google Search</title>
   </bookmark>
+  <bookmark href="https://www.youtube.com/channel/UC5e6XLQeSh1GM6phQX3u94Q" id="913">
+    <title>ユアネス-yourness- - YouTube</title>
+  </bookmark>
+  <bookmark href="https://www.google.com/search?ie=UTF-8&amp;q=Tokyo+Karankoron&amp;rlz=1C1CHBF_enCA946CA946&amp;sourceid=chrome" id="914">
+    <title>Tokyo Karankoron - Google Search</title>
+  </bookmark>
 </folder>
 <folder id="60">
   <title>food</title>
@@ -2477,6 +2483,9 @@
   <bookmark href="https://www.tiktok.com/@brianlamarstokes" id="825">
     <title>Brian | Therapist But Chill (@brianlamarstokes) | TikTok</title>
   </bookmark>
+  <bookmark href="https://www.tiktok.com/@danafreakingdonnelly" id="915">
+    <title>Dana Donnelly (@danafreakingdonnelly) | TikTok</title>
+  </bookmark>
 </folder>
 <folder id="826">
   <title>tools</title>
@@ -2528,9 +2537,6 @@
   <bookmark href="https://github.com/man15h/tellyscope" id="842">
     <title>man15h/tellyscope: Debloat your Android TV, install apps, browse and transfer files on it, all from your phone. no root, no PC.</title>
   </bookmark>
-  <bookmark href="https://tru.earth/blogs/tru-living/mastering-the-art-of-hand-washing-polyester" id="843">
-    <title>Mastering the Art of Hand Washing Polyester – Tru Earth US</title>
-  </bookmark>
   <bookmark href="https://store.devynpc.com/products/boxplates" id="844">
     <title>BoxPlates</title>
   </bookmark>
@@ -2548,6 +2554,9 @@
   </bookmark>
   <bookmark href="https://github.com/Gathin23/cleanyourtv" id="849">
     <title>Gathin23/cleanyourtv: Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.</title>
+  </bookmark>
+  <bookmark href="https://github.com/isaacsa51/Minus/releases" id="916">
+    <title>Releases · isaacsa51/Minus</title>
   </bookmark>
 </folder>
 <folder id="850">
@@ -2672,6 +2681,9 @@
   <bookmark href="https://wiki.lineageos.org/devices/dodge/" id="890">
     <title>Info about dodge | LineageOS Wiki</title>
   </bookmark>
+  <bookmark href="https://www.reddit.com/r/LineageOS/comments/1sdd6oa/best_way_to_back_up_stuff_like_pictures_and/?solution=6b984b5103d179f66b984b5103d179f6&amp;js_challenge=1&amp;jsc_token=2824be10929bdc604753c70a67a1c33135766e2805c2a1c980958dafbc7c6ab4&amp;jsc_orig_r=" id="917">
+    <title>Best way to back up stuff like pictures and contacts prior to installing? : r/LineageOS</title>
+  </bookmark>
 </folder>
 <folder id="891">
   <title>if leave telus</title>
@@ -2686,7 +2698,7 @@
   </bookmark>
 </folder>
 <bookmark href="https://www.youtube.com/watch?v=RGI0G9o01gM&amp;t=2s" id="895">
-  <title>Idaho&apos;s Impossible Rainforest</title>
+  <title>Idaho&apos;s Impossible Rainforest </title>
 </bookmark>
 <bookmark href="https://www.youtube.com/watch?v=Umy7hsw7pF0" id="896">
   <title>The Forest at the Bottom of the World - YouTube</title>
@@ -2738,5 +2750,14 @@
 </bookmark>
 <bookmark href="https://www.simonandschuster.com/books/If-I-Were-You-Id-Kill-Myself/Imani-Barbarin/9781668009451?utm_id=97760_v0_s00_e0_tv6" id="912">
   <title>If I Were You, I&apos;d Kill Myself | Book by Imani Barbarin | Official Publisher Page | Simon &amp; Schuster</title>
+</bookmark>
+<bookmark href="https://gemini.google.com/app" id="918">
+  <title></title>
+</bookmark>
+<bookmark href="https://www.sharkninja.co.uk/blog/how-to-clean-shark-vacuum-filters.html" id="919">
+  <title>How to Clean Your Shark Vacuum Filters - SharkNinja UK</title>
+</bookmark>
+<bookmark href="https://tru.earth/blogs/tru-living/mastering-the-art-of-hand-washing-polyester" id="843">
+  <title>Mastering the Art of Hand Washing Polyester – Tru Earth US</title>
 </bookmark>
 </xbel>
