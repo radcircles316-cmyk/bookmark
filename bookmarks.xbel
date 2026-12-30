@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :924: for Floccus bookmark sync browser extension -->
+<!--- highestId :925: for Floccus bookmark sync browser extension -->
 
 <bookmark href="https://www.youtube.com/feed/subscriptions" id="1">
   <title></title>
@@ -2765,5 +2765,8 @@
 </bookmark>
 <bookmark href="https://github.com/zhfahim/anchor?ref=opensourceprojects.dev" id="920">
   <title>GitHub - ZhFahim/anchor at opensourceprojects.dev · GitHub</title>
+</bookmark>
+<bookmark href="https://www.kodak.retopro.co/products/kodak-slidetag-br-keychain-photo-display-and-tracker-blind-box" id="925">
+  <title>KODAK SlideTag Keychain Photo Display and Tracker Blind Box | Kodakfilm.reto</title>
 </bookmark>
 </xbel>
