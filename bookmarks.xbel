@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :923: for Floccus bookmark sync browser extension -->
+<!--- highestId :924: for Floccus bookmark sync browser extension -->
 
 <bookmark href="https://www.youtube.com/feed/subscriptions" id="1">
   <title></title>
@@ -2563,6 +2563,9 @@
   </bookmark>
   <bookmark href="https://cellulardata.ubigi.com/plan-offer-cntraveller/?session=1wE3RQWumxyZWb70HoRukV5uUkr2TpR7h1oiRw0&amp;sharedid=cntraveller.com&amp;code=&amp;subId1=&amp;subId2=&amp;uvalue=1wE3RQWumxyZWb70HoRukV5uUkr2TpR7h1oiRw0&amp;irgwc=1&amp;afsrc=1" id="923">
     <title>Get an affordable travel eSIM data plan.</title>
+  </bookmark>
+  <bookmark href="https://www.airhubapp.com/?irclickid=wJx0RFWvFxyZWZ1TVAwi73eOUkr2Tpwyh1oiRw0&amp;sharedid=cntraveller.com&amp;irpid=10078&amp;irgwc=1&amp;afsrc=1" id="924">
+    <title>Buy Travel eSIM with 5G Voice &amp; Data for 190+ Countries | Airhub</title>
   </bookmark>
 </folder>
 <folder id="850">
