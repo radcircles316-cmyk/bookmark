@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :921: for Floccus bookmark sync browser extension -->
+<!--- highestId :922: for Floccus bookmark sync browser extension -->
 
 <bookmark href="https://www.youtube.com/feed/subscriptions" id="1">
   <title></title>
@@ -2557,6 +2557,9 @@
   </bookmark>
   <bookmark href="https://github.com/isaacsa51/Minus/releases" id="916">
     <title>Releases · isaacsa51/Minus</title>
+  </bookmark>
+  <bookmark href="https://www.pocketpills.com/search" id="922">
+    <title>Drug Prices in Canada | Compare Medication Costs</title>
   </bookmark>
 </folder>
 <folder id="850">
